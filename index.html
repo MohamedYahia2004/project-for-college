@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>فول وفلافل محمد يحيي زكريا</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>فول وفلافل محمد يحيي زكريا</h1>
+      <nav>
+        <a href="#menu">القائمة</a>
+        <a href="#prices">الأسعار</a>
+        <a href="#contact">اتصل/اطلب</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container">
+      <h2>أطيب فول وفلافل في الحتة — طازة وساخن</h2>
+      <p></p>
+      <a class="btn" href="#menu">شوف القائمة</a>
+    </div>
+  </main>
+
+  <section id="menu" class="section">
+    <div class="container">
+      <h3>قائمة الطعام</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>سندوتش فول</h4>
+          <p>فول مدمس بالزيت والليمون، طعم بلدي.</p>
+          <div class="price">10 ج.م</div>
+        </article>
+
+        <article class="card">
+          <h4>سندوتش فول بالخلطة</h4>
+          <p>فول مع طحينة، بصل، طماطم وخليط خاص.</p>
+          <div class="price">15 ج.م</div>
+        </article>
+
+        <article class="card">
+          <h4>سندوتش فلافل</h4>
+          <p>فلافل مقرمشة، مخلل وصلصة طحينة.</p>
+          <div class="price">12 ج.م</div>
+        </article>
+
+        <article class="card">
+          <h4>صحن فول للعائلة</h4>
+          <p>حجم كبير يكفي 3-4 أشخاص.</p>
+          <div class="price">45 ج.م</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="section alt">
+    <div class="container">
+      <h3>تفاصيل الأسعار وإضافات</h3>
+      <ul class="price-list">
+        <li>زيادة جبنة / بيض: +5 ج.م</li>
+        <li>إضافة بطاطس: +3 ج.م</li>
+        <li>مشروبات (مياه/بيبسي): 5 ج.م</li>
+        <li>توصيل داخل المدينة: 10 ج.م</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h3>اطلب الآن</h3>
+      <p>للطلب: اتصل على <strong>010-1234-5678</strong> أو ابعت إيميل: <a href="mailto:orders@titofood.com">orders@titofood.com</a></p>
+
+      <form class="order-form" onsubmit="alert('هذا نموذج تجريبي — غير موصل'); return false;">
+        <label>الاسم
+          <input type="text" name="name" placeholder="اسمك" required>
+        </label>
+        <label>الطلب
+          <select name="item">
+            <option>سندوتش فول</option>
+            <option>سندوتش فول بالخلطة</option>
+            <option>سندوتش فلافل</option>
+            <option>صحن فول للعائلة</option>
+          </select>
+        </label>
+        <label>العنوان/ملاحظات
+          <input type="text" name="address" placeholder="عنوان التوصيل أو ملاحظات">
+        </label>
+        <button class="btn" type="submit">إرسال الطلب</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 فول وفلافل محمد يحيي زكريا — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+</body>
+</html>
